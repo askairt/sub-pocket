@@ -1,0 +1,19 @@
+# Android / Gradle
+.gradle/
+build/
+**/build/
+local.properties
+*.iml
+.idea/
+.cxx/
+captures/
+.externalNativeBuild/
+
+# Built APKs (upload APKs via GitHub Releases instead of git history)
+*.apk
+*.aab
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp

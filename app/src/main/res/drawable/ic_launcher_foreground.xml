@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Glowing Amber LED Ring Arc (270 deg) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFA51F"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:pathData="M34.2,73.8 A28,28 0 1,1 73.8,73.8" />
+    <!-- Outer Knurled Knob Skirt -->
+    <path
+        android:fillColor="#0D0F14"
+        android:pathData="M54,32 A22,22 0 1,1 53.99,32 Z" />
+    <!-- Metallic Top Cap -->
+    <path
+        android:fillColor="#2D3340"
+        android:strokeColor="#565F70"
+        android:strokeWidth="1.5"
+        android:pathData="M54,37 A17,17 0 1,1 53.99,37 Z" />
+    <!-- Crisp White/Amber Pointer Bar pointing to 2 o'clock -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M57,51 L68,40" />
+    <!-- Red Multidrive LED dot -->
+    <path
+        android:fillColor="#FF3B30"
+        android:pathData="M54,77 A3.2,3.2 0 1,1 53.99,77 Z" />
+</vector>

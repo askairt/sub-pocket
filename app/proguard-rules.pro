@@ -1,0 +1,1 @@
+-keep class com.sub37.synth.audio.NativeSynth { *; }
